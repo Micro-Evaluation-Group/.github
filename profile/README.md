@@ -30,9 +30,10 @@ Micro Evaluation Group (MEG) is a highly specialized adversarial engineering and
 ### Latest Activity
 
 <!-- ACTIVITY:START -->
-- 🌿 Created branch `dependabot/cargo/cpp_demangle-0.6.0` in [Micro-Evaluation-Group/CrashRustler](https://github.com/Micro-Evaluation-Group/CrashRustler) — *Nov 24*
+- 🔃 Opened PR #28 in [Micro-Evaluation-Group/CrashRustler](https://github.com/Micro-Evaluation-Group/CrashRustler) — *Dec 08*
+- 🔃 Opened PR #27 in [Micro-Evaluation-Group/CrashRustler](https://github.com/Micro-Evaluation-Group/CrashRustler) — *Dec 08*
 
-<sub>Last updated: Dec 08, 2026 at 00:07 CT</sub>
+<sub>Last updated: Dec 08, 2026 at 18:11 CT</sub>
 <!-- ACTIVITY:END -->
 
 ---
